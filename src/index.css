@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+
+/* Colours are sampled from the video frames. */
+@theme {
+  --color-royal: #1a347a;
+  --color-panel: #142e6d;
+  --color-corner: #09306e;
+  --color-sky: #3299f1;
+  --color-rose: #fd0e85;
+  --color-frame: #f0913a;
+  --color-ink: #10214f;
+
+  --font-sans: 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif;
+  --font-slot: 'Bebas Neue', 'Arial Narrow', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-royal font-sans text-white antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+  }
+}
+
+/* The video's heavy, wide capitals */
+@utility type-impact {
+  font-weight: 900;
+  font-stretch: 118%;
+  text-transform: uppercase;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+/* Text resolves from a blur, as the video's titles do */
+@utility reveal-blur {
+  animation: resolve 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes resolve {
+  from {
+    opacity: 0;
+    filter: blur(14px);
+  }
+}
+
+/* The SKILLHER outline draws itself, then its lines appear */
+.draw-box rect {
+  stroke-dasharray: 1.02;
+  stroke-dashoffset: 1.02;
+}
+.draw-box[data-seen='true'] rect {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1100ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+  }
+}
