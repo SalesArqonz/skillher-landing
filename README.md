@@ -1,6 +1,6 @@
 # NAREDCO Mahi SkillHER landing page
 
-React + Tailwind CSS, built with Vite. The copy lives in `src/content.js` and comes from the campaign video.
+React + Tailwind CSS, built with Vite. Campaign copy is in `src/content.js`; the schedule, speakers, fees and contacts are in `src/programme.js`. Both come from the promo video and brochure.
 
 ## Run it
 

@@ -8,6 +8,7 @@ export default function Glimpses() {
         <h2 id="glimpse-title" className="type-impact max-w-3xl text-[clamp(1.5rem,4vw,2.75rem)]">
           Here’s a glimpse of what learning looks like
         </h2>
+        <p className="mt-4 text-lg text-white/90">From past online sessions.</p>
         <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 lg:grid-cols-4">
           {glimpses.map(({ src, caption, alt }) => (
             <li key={src}>

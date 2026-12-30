@@ -1,4 +1,4 @@
-// Every fact here is taken from the campaign video. Edit copy in this file only.
+// Campaign copy from the promo video and brochure. Schedule, speakers, fees and contacts are in programme.js.
 import glimpse1 from './assets/glimpse-1.webp'
 import glimpse2 from './assets/glimpse-2.webp'
 import glimpse3 from './assets/glimpse-3.webp'
@@ -12,8 +12,9 @@ export const campaign = {
   name: 'NAREDCO Mahi SkillHER',
   headline: 'A powerful learning experience for the real estate sector',
   intro:
-    'NAREDCO Mahi SkillHER is a women’s leadership initiative, in association with Zeus Law and MIT University.',
+    'An online legal series empowering women professionals and entrepreneurs with essential legal knowledge and practical skills for the real estate sector.',
   dates: '14–21 January, 2027',
+  time: '6:00 PM – 7:30 PM',
   mode: 'Online Mode',
   sessionLength: '90 Min Sessions',
   highlights: ['8 modules', 'Expert-led learning', 'Practical legal insights'],
